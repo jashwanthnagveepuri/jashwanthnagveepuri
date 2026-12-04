@@ -1842,13 +1842,18 @@
     },
     {
       "date": "2026-12-03",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-04",
       "count": 0,
       "level": 0
     }
   ],
   "stats": {
-    "total_last_year": 231,
-    "current_streak": 1,
+    "total_last_year": 232,
+    "current_streak": 2,
     "longest_streak": 121,
     "best_day": {
       "date": "2026-05-09",
@@ -1909,7 +1914,7 @@
       },
       {
         "month": "2026-12",
-        "count": 1
+        "count": 2
       }
     ]
   }
